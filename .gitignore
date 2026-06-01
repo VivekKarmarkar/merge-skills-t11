@@ -1,0 +1,42 @@
+# Secrets / env
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+*.log
+*.swp
+*~
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# LaTeX build artifacts (keep .tex and .pdf deliverables)
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+
+# Vision-stack pipeline intermediates
+_vision_*.tmp
+_vision_*.tsv
+.playwright-mcp/
+
+# Tmp
+tmp/
